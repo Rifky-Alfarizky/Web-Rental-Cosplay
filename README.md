@@ -1,5 +1,3 @@
-# Web-Rental-Cosplay
-WEB PENGELOLA RENTAL COSPLAY YANG SANGAT SAYANG SEKALI JIKA ANDA LEWATKAN, PUSING DENGAN MENGATUR SEGALA KEPERLUAN COSPLAY SEGALA MACAM???????? TENANG DI WEBSITE INI ANDA AKAN MENDAPATKAN PENGALAMAN YANG SANGAT AMAT HEBAT MANTAP LUAR BIASA, HANYA DENGAN SATU WEBSITE INI SAJA SEMUA KEBUTUHAN COSPLAY ANDA AKAN TERSEDIA SEMUA😹😹😹😹😹😹😹😹😹😹😹😹
 # 🎭 CosRent - Web Rental Cosplay
 
 Website pengelola rental kostum cosplay (tugas mata kuliah Pemrograman Web). Dibuat dengan PHP native, MySQL, HTML, CSS, dan JavaScript, dijalankan dengan Laragon. Backend dan frontend sudah menyatu: halaman web memakai fungsi backend yang sama dengan API-nya.
